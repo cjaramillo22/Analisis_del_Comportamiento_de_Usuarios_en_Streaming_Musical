@@ -62,9 +62,13 @@ Estos resultados pueden ser útiles para la toma de decisiones relacionadas con 
 
 ## 📁 Estructura del repositorio
 ├── notebooks/
+
 │ └── music_streaming_analysis.ipynb
+
 ├── datasets/
+
 │ └── music_project_en.csv
+
 ├── README.md
 
 ---
